@@ -95,20 +95,6 @@ Features:
 
 The dataset contains customer transaction records, demographic information, sales data, and calculated RFM scores used for customer segmentation.
 
-## Dashboard Preview
-
-### Customer Demographics
-
-
-
-### Customer Segmentation
-
-![Customer Segmentation](images/customer_segmentation.png)
-
-### Customer Details
-
-![Customer Details](images/customer_details.png)
-
 ## Business Value
 
 This project demonstrates how businesses can leverage customer data to improve decision-making, increase customer engagement, and maximize revenue through data-driven customer segmentation.
