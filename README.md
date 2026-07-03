@@ -1,4 +1,4 @@
-For GitHub, it's better to use a **README.md style project description**.
+
 
 # 📊 Customer Segmentation Using RFM Analysis
 
